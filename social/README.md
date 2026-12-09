@@ -10,11 +10,14 @@ Rule (Ameer, 2026-11-18): VARY the card style across tool posts: alternate 'bili
 | card-bi-points.jpg | points | COGO + AutoCAD points -> CSV (bilingual) |
 | card-bi-kml.jpg | kml | DWG -> Google Earth KMZ (bilingual) |
 | card-bi-pdf.jpg | pdf | DWG -> PDF at a chosen scale (bilingual) |
+| card-bi-landxml.jpg | tin_landxml | TIN surface -> LandXML, on site from the phone (bilingual) |
+| card-bi-fieldfiles.jpg | field_files | free browser survey point tools: GSI, SDR, JobXML, RAW, RW5, DAT -> KML/DXF/Excel/LandXML (bilingual) |
+| card-bi-pointcloud.jpg | point_cloud | free browser point cloud tools: LAS/LAZ/PLY/XYZ, 3D view, crop, thin, export (bilingual) |
 | card-bi-tools.jpg | overview | converter + TIN only; do not use once other tools are live and featured |
 | card-checks-en.jpg / card-checks-ar.jpg | tips | 3 checks before sending a DWG (version, PURGE/AUDIT, proxies) |
 | shot-site-home.png | converter | real screenshot of the site home |
 | shot-tin-picker-en.png / -ar.png | tin_points | real screenshot of the surface picker |
-| card-<converter|tin|points|kml|pdf|tools>-en.jpg / -ar.jpg | same tools | single-language cards for the 'platform' style |
+| card-<converter|tin|landxml|points|kml|pdf|fieldfiles|pointcloud|tools>-en.jpg / -ar.jpg | same tools | single-language cards for the 'platform' style |
 
 ## Tool links (site redesign, 2026-11-19)
 Link straight to the featured tool in the post text:
@@ -23,6 +26,9 @@ Link straight to the featured tool in the post text:
 | converter (DWG) | https://c3d-to-cad.vercel.app |
 | converter (DXF) | https://c3d-to-cad.vercel.app/?tool=dxf |
 | tin_points | https://c3d-to-cad.vercel.app/?tool=points |
+| tin_landxml (same TIN tool, LandXML button on the order page) | https://c3d-to-cad.vercel.app/?tool=points |
+| field_files (free browser points tools) | https://c3d-to-cad.vercel.app/points-tools.html |
+| point_cloud (free browser point cloud tools) | https://c3d-to-cad.vercel.app/point-cloud.html |
 | points (COGO/AutoCAD points) | https://c3d-to-cad.vercel.app/?tool=cogo |
 | kml | https://c3d-to-cad.vercel.app/?tool=kml |
 | pdf | https://c3d-to-cad.vercel.app/?tool=pdf |
