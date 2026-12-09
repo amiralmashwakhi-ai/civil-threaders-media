@@ -431,7 +431,8 @@
     $("thinMode").onchange = function () { thinHelp(); st.dirty = true; fmtUi(); };
     ["spacing", "everyN"].forEach(function (id) { $(id).addEventListener("input", function () { st.dirty = true; fmtUi(); }); });
     $("runBtn").onclick = function () { run().catch(function () {}); };
-    document.querySelectorAll('input[name="fmt"]').forEach(function (r) { r.onchange = function () { if (fmt() === "xyz") $("outHead").checked = false; else if (fmt() === "csv") $("outHead").checked = true; fmtUi(); }; });
+    document.querySelectorAll('input[name="fmt"]').forEach(function (r) { r.onchange = function () { $("outHead").checked = false; fmtUi(); }; });
+    $("outHead").checked = false;   // no header line by default (Ameer 2026-12-09)
     $("cols").onchange = fmtUi;
     $("dlBtn").onclick = download;
     window.addEventListener("beforeunload", function (e) { if (st.busy) { e.preventDefault(); e.returnValue = ""; } });
